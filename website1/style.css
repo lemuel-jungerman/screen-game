@@ -1,0 +1,40 @@
+body {
+    background-color: darkcyan;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: cyan;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+}
+
+@media screen and (min-width : 576px) {
+    body {
+        background-color: blueviolet;
+    }
+}
+
+@media screen and (min-width : 768px) {
+    body {
+        background-color: chocolate;
+    }
+}
+
+@media screen and (min-width : 990px) {
+    body {
+        background-color: chartreuse;
+    }
+}
+
+@media screen and (min-width : 1200px) {
+    body {
+        background-color: gold;
+    }
+}
